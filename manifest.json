@@ -1,0 +1,20 @@
+{
+  "name": "Jain's Figma AI Designer",
+  "id": "figma-ai-designer-plugin",
+  "api": "1.0.0",
+  "main": "code.js",
+  "ui": "ui-build.html",
+  "editorType": [
+    "figma",
+    "figjam"
+  ],
+  "documentAccess": "dynamic-page",
+  "networkAccess": {
+    "allowedDomains": [
+      "https://api.openai.com",
+      "https://api.groq.com",
+      "https://generativelanguage.googleapis.com"
+    ],
+    "reasoning": "Required to communicate with AI APIs for natural language design generation."
+  }
+}
